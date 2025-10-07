@@ -1,0 +1,5 @@
+field,type,unit,description,example
+timestamp,string,ISO8601,Marca de tiempo de la medición,2025-10-01T00:00:00Z
+ghi_wm2,float,W/m2,Irradiancia global horizontal,800
+power_kw,float,kW,Potencia eléctrica activa,5.2
+site,string,-,Sitio de medición,huancayo

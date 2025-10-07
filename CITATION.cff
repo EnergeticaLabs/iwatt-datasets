@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "iWatt.club: Dataset v0 — Series horarias de operación eléctrica (Huancayo, PE)"
+authors:
+  - family-names: Blancas Sánchez
+    given-names: Jordan
+    orcid: https://orcid.org/0009-0005-8535-3669
+type: dataset
+keywords:
+  - energia
+  - sistemas de potencia
+  - fotovoltaica
+  - MAPE
+  - Huancayo
+license: CC-BY-4.0
+repository-code: https://github.com/EnergeticaLabs/iwatt-datasets
+version: 0.1.0
+date-released: 2025-10-07

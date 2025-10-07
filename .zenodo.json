@@ -1,0 +1,17 @@
+{
+  "upload_type": "dataset",
+  "title": "iWatt.club: Dataset v0 — Series horarias de operación eléctrica (Huancayo, PE)",
+  "creators": [
+    {
+      "name": "Blancas Sánchez, Jordan",
+      "orcid": "0009-0005-8535-3669",
+      "affiliation": "Energética Labs; VATIO S.A.C."
+    }
+  ],
+  "keywords": ["energia", "sistemas de potencia", "fotovoltaica", "MAPE", "Huancayo"],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/EnergeticaLabs/iwatt-datasets",
+  "version": "0.1.0",
+  "publication_date": "2025-10-07"
+}
